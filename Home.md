@@ -15,7 +15,7 @@ $ npm install
 $ npm run start
 ```
 
-## Pages
+## 📑 Pages
 - About
 - Experiences
 - Services
